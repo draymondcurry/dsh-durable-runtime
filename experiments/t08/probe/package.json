@@ -1,0 +1,16 @@
+{
+  "name": "dsh-durable-session-probe",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": ["dist/index.js", "dist/identity.js", "dist/derived.js", "dist/approval.js", "cordis.patch.yml"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "engines": { "dsh": "0.3.0-rc.4" },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-agent": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-session": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  }
+}

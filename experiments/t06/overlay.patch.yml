@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-durable-probe
+      name: ./probe/index.js

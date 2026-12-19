@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-durable-session-probe
+      name: dsh-durable-session-probe

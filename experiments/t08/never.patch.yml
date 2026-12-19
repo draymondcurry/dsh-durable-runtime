@@ -1,0 +1,8 @@
+# Test-only SDK overlay. Keep the workspace confinement unchanged.
+- id: permission
+  config:
+    defaultPreset: t08-never
+    presets:
+      t08-never:
+        sandbox: workspace-write
+        approval: never
